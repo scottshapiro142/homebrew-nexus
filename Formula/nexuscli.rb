@@ -1,4 +1,4 @@
-class Nexus < Formula
+class Nexuscli < Formula
   desc "Local-first agent layer for tabular data — drop a sheet, get an MCP server"
   homepage "https://nexuscli.dev"
   url "https://registry.npmjs.org/@pixeldesigns/nexus/-/nexus-0.3.3.tgz"

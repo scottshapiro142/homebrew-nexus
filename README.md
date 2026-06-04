@@ -6,14 +6,16 @@ Homebrew tap for [Nexus](https://nexuscli.dev) — a local-first agent layer for
 
 ```sh
 brew tap scottshapiro142/nexus
-brew install nexus
+brew install nexuscli
 ```
 
 Or in one command:
 
 ```sh
-brew install scottshapiro142/nexus/nexus
+brew install scottshapiro142/nexus/nexuscli
 ```
+
+> Formula is named `nexuscli` (not `nexus`) to avoid colliding with Sonatype's `nexus` formula in homebrew-core. The installed binary is still called `nexus`.
 
 ## What you get
 
